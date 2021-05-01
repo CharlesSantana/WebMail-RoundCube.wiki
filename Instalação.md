@@ -1,5 +1,5 @@
 
-Neste WIKI instalaremos instalar o Servidor de E-mail, utilizando <li><a href="https://github.com/CharlesSantana/WebMail-RoundCube/wiki/Conceitos#DECOVET">POSTFIX E DECOVET</a></li>
+Neste WIKI instalaremos instalar o Servidor de E-mail, utilizando <a href="https://github.com/CharlesSantana/WebMail-RoundCube/wiki/Conceitos#DECOVET">POSTFIX E DECOVET</a>
 Para instalar um server de email precisaremos de algunas especificacoes...
 
 Requerimentos basicos
