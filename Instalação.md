@@ -10,5 +10,4 @@ Requerimentos basicos
 
 03 - Usaremos o Ubuntu Server Core 20.04 <a href="https://github.com/CharlesSantana/Linux/wiki/01-Instala%C3%A7%C3%A3o-de-Server-Linux-Ubuntu" target="_blank">Clique aqui para apreder a configurar</a>
 
-<a href="https://www.homehost.com.br/" target="_blank">
-Página inicial da HomeHost</a>
+<a href="https://www.homehost.com.br/" target="_blank">Página inicial da HomeHost</a>
