@@ -9,8 +9,6 @@
 Acompanhe a instalacao de um servidor webmail funcional.
 
 Clique aqui (https://github.com/CharlesSantana/WebMail-RoundCube/wiki)
-
-Clique aqui (https://github.com/CharlesSantana/WebMail-RoundCube/wiki)
 <ol>
 <li><a href="#requirements">Conceitos</a></li>
 <li><a href="#usage">Requerimentos</a></li>
