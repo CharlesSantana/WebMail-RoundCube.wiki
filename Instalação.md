@@ -10,24 +10,24 @@ Requerimentos basicos
 
 03 - Usaremos o Ubuntu Server Core 20.04 <a href="https://github.com/CharlesSantana/Linux/wiki/01-Instala%C3%A7%C3%A3o-de-Server-Linux-Ubuntu" target="_blank">Clique aqui para apreder a configurar</a>
 
-04 - Instalacao do Apache
+### 04 - Instalacao do Apache
 
-05 - Instalacao do Banco de Dados - MariaDB
+### 05 - Instalacao do Banco de Dados - MariaDB
 
-6 - Instalacao do PHP
+### 6 - Instalacao do PHP
 
-04 - Instalando o postfix
+### 04 - Instalando o postfix
 
-08- testando o postfix
+### 08- testando o postfix
 
-09 instando o decovet
+### 09 instando o decovet
 
-10 instando o Rpundcube
+### 10 instando o Rpundcube
 
-11 Configurando o Apache
+### 11 Configurando o Apache
 
-12 configurando o RoundCube
+### ### 12 configurando o RoundCube
 
-13-Configurando o primeiro usuario e senha
+### 13-Configurando o primeiro usuario e senha
 
 
