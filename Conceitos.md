@@ -31,7 +31,7 @@ https://blog.saphir.com.br/smtp-o-que-e-e-como-funciona/#:~:text=O%20SMTP%20ou%2
 
 
 
-Sugestao - https://blog.remontti.com.br/3744 / https://www.tecmint.com/setup-postfix-mail-server-in-ubuntu-debian/ / 
+Sugestao de leitura - https://blog.remontti.com.br/3744 / https://www.tecmint.com/setup-postfix-mail-server-in-ubuntu-debian/ / 
 
 
 
