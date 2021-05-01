@@ -8,8 +8,10 @@
  
 ### Conceitos
 
-Para seu entendimento darei alguns conceitos para que a instalação seja entendivel.
+Para seu entendimento darei alguns conceitos para facilitar a instalacao.
 
-O Roundcube Webmail é um cliente IMAP gratuito e de código aberto baseado na web, escrito em PHP. Com sua interface de usuário intuitiva e semelhante a um desktop, o Roundcube oferece uma maneira fácil de verificar e gerenciar seus e-mails usando o navegador da web.
-Ele fornece todas as funcionalidades que você esperaria de um cliente de email, incluindo suporte completo a MIME e HTML, um catálogo de endereços, gerenciamento de pastas, pesquisa avançada de mensagens, verificação ortográfica e muito mais.
+O RoundCube é um cliente de e-mail IMAP, gratuito que é baseado em uma interface web semelhante a um aplicativo. Oferece muitas funconalidades que todo cliente de email precisa para ser essencial ao uso tanto pessoal quanto empresarial.Seu suporte inclui, catalogo de enderecos, gerenciamento de pastas, pesquisa avancada de mensagems, verificacao ortografica e muitas outras surpresas. https://roundcube.net/
+
+
+
 
