@@ -26,7 +26,7 @@ Requerimentos basicos
 
 ### 11 Configurando o Apache
 
-### ### 12 configurando o RoundCube
+### 12 configurando o RoundCube
 
 ### 13-Configurando o primeiro usuario e senha
 
