@@ -8,4 +8,4 @@ Requerimentos basicos
 
 02 - Uma maquina fisica ou virtualizada
 
-03 - Usaremos o Ubuntu Server Core 20.04 <a href="https://github.com/CharlesSantana/linux/wiki/">Clique aqui para apreder a configurar</a>
+03 - Usaremos o Ubuntu Server Core 20.04 <a href="https://github.com/CharlesSantana/Linux/wiki/01-Instala%C3%A7%C3%A3o-de-Server-Linux-Ubuntu/">Clique aqui para apreder a configurar</a>
