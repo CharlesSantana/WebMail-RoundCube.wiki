@@ -6,8 +6,7 @@
  
 ### Instalação de Servidor de Email - WebMail-RoundCube
 
-GitHub GitHub go.mod Go version GitHub commit activity GitHub last commit GitHub contributors
-
+Acompanhe a instalacao de um servidor webmail funcional.
 Documentation
 For documentation, please reference to wiki.
 
@@ -29,20 +28,9 @@ Clique aqui (https://github.com/CharlesSantana/WebMail-RoundCube/wiki)
 
 
 <ol>
-<li><a href="#requirements">Requirements</a></li>
-<li><a href="#usage">Usage</a></li>
-<li><a href="#todo">Todo</a></li>
-<li><a href="#contribute">Contribute</a></li>
-<li><a href="#image-copyright-claims">Image Copyright Claims</a></li>
-</ol>
-
-
-
-<ol>
-<li><a href="#1">Requirements</a></li>
-<li><a href="#02">Usage</a></li>
-<li><a href="#03>Todo</a></li>
-<li><a href="#03">Contribute</a></li>
+<li><a href="#requirements">Conceitos</a></li>
+<li><a href="#usage">Requerimentos</a></li>
+<li><a href="#todo">Instalacao</a></li>
 <li><a href="#image-copyright-claims">Image Copyright Claims</a></li>
 </ol>
 
@@ -53,63 +41,4 @@ Clique aqui (https://github.com/CharlesSantana/WebMail-RoundCube/wiki)
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-1
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-02
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-03
 
