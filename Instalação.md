@@ -373,3 +373,18 @@ Termine o Cadastro e pronto deixe o cliente acessar o e-mail pelo Browser de Pre
 
 ![Captura de tela_2021-05-02_15-05-56](https://user-images.githubusercontent.com/61568309/116822930-efe1f700-ab57-11eb-881d-3bf667a41108.png)
 
+## Adendo - MONITORAMENTO
+
+Entre no site **https://www.freshworks.com/website-monitoring/** faca um cadastro e monitore o seu servico e seus links
+
+o bom é que vocẽ pode monitora ate 50 links de graça. Viu como é bom!!!
+
+Clique e veja o monitoramento para este serviço.
+
+https://statuspage.freshping.io/52495-linuxitz
+
+![Captura de tela_2021-05-02_15-59-39](https://user-images.githubusercontent.com/61568309/116824211-6cc49f00-ab5f-11eb-8a40-9e80ed07720e.png)
+
+Espero que esteja feliz com seu novo email
+
+
