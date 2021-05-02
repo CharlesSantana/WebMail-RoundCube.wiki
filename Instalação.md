@@ -10,16 +10,9 @@
 [![GitHub last commit](https://img.shields.io/badge/Professor-Paulo_Henrique_PH-blue?style=&logo=Linux&link=https://https://github.com/agenteph/)](https://github.com/agenteph)
   
 ### Instalação de Servidor de Email - WebMail-RoundCube
-https://github.com/CharlesSantana/WebMail-RoundCube/wiki/Instalacao/#unique-id
-
-
-
-
-
-
-
 
 ### Instalação
+
 Neste WIKI instalaremos o Servidor de E-mail, utilizando <a href="https://github.com/CharlesSantana/WebMail-RoundCube/wiki/Conceitos">POSTFIX E DECOVET</a>
 Para instalar um server de e-mail precisaremos de algumas especificações...
 
@@ -47,7 +40,7 @@ Usaremos o Ubuntu Server Core 20.04 <a href="https://github.com/CharlesSantana/L
 **Em noso Case usaremos: PHP 7,2 - MariaDB - Postfix - Decovet - RoundCube ( mais atual )**
 **Tenha em mente que você devera definir o nome de seu dominio em sua maquina, e possuir um registro.br para publicação.**
 
-### 01 - Publicacao Registo.br
+### 01 - Publicação no Registo.br
 
 Primeiro passo sera definir o nome do host FQDN ( Fully Qualified Domain Name ) qualificado, que servira para identificar tanto a maquina quanto apontar para as configuracoes do server que sera criado. Basicamente o termo é mudar o nome da maquina
 
