@@ -10,7 +10,7 @@
 [![GitHub last commit](https://img.shields.io/badge/Professor-Paulo_Henrique_PH-blue?style=&logo=Linux&link=https://https://github.com/agenteph/)](https://github.com/agenteph)
   
 ### Instalação de Servidor de Email - WebMail-RoundCube
-https://github.com/CharlesSantana/WebMail-RoundCube/wiki/Instala%C3%A7%C3%A3o/#unique-id
+https://github.com/CharlesSantana/WebMail-RoundCube/wiki/Instalacao/#unique-id
 
 
 
