@@ -115,11 +115,23 @@ sudo apt install mailutils
 Este pacote ira instalar as o POSTFIX e suas dependencias, bem como automaticamente chamara a configuração. 
 ![Captura de tela_2021-05-02_00-42-39](https://user-images.githubusercontent.com/61568309/116801335-668ede00-aadf-11eb-8de8-179bd03118ca.png)
 
-Observe que na configuracao do postfiz ira fazr algumas perguntas na tela,
+Observe que na configuracao do postfiz ira fazr algumas perguntas na tela.
+
+A opção padrão é **Internet Site** Essa é a opção recomendada para este e a maioria de caso de uso. 
+
+Então, pressione TAB e, depois, ENTER. Se você só vir o texto de descrição, pressione TAB para selecionar OK, depois ENTER.
+
+Digite o Seu dominio, mesmo que que vc colocou no seu computador quando vc renomeou e registrou o MX no Registro.br
 
 ![posrfix](https://user-images.githubusercontent.com/61568309/116801363-a786f280-aadf-11eb-91b9-e59c1d2a3992.png)
 
+
+
 ![postfixx](https://user-images.githubusercontent.com/61568309/116801366-b2418780-aadf-11eb-8c46-725a9455a54e.png)
+
+Se ele não aparecer automaticamente ou se precisar reconfigurar, execute o seguinte comando para iniciá-lo:
+
+sudo dpkg-reconfigure postfix
 
 ### 08- testando o postfix
 
