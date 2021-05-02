@@ -10,14 +10,9 @@
 [![GitHub last commit](https://img.shields.io/badge/Professor-Paulo_Henrique_PH-blue?style=&logo=Linux&link=https://https://github.com/agenteph/)](https://github.com/agenteph)
   
 ### Instalação de Servidor de Email - WebMail-RoundCube
- 
-<div id="tips">Useful Tips Section</div> <!-- crie um ID para a div ou span -->
-Ou com outro link:
+ https://examplesite.com/pageslug/#unique-id
 
-<div id="tips">Useful Tips Section</div>
-Chamando outro link para a posição da div ou do link anterior:
 
-<a href="#tips">Visit the Useful Tips Section</a> <!-- Utilize esta Id com # no link para ir até este local -->
 
 
 
@@ -400,7 +395,5 @@ https://statuspage.freshping.io/52495-linuxitz
 
 Espero que esteja feliz com seu novo email
 
-
-
-<a href="#tips">Visit the Useful Tips Section</a> <!-- Utilize esta Id com # no link para ir até este local -->
+<p id="unique-id">O link saltará para cá</p>
 
