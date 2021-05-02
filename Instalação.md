@@ -18,6 +18,20 @@ Para instalar um server de e-mail precisaremos de algumas especificações...
 03 - Usaremos o Ubuntu Server Core 20.04 <a href="https://github.com/CharlesSantana/Linux/wiki/01-Instala%C3%A7%C3%A3o-de-Server-Linux-Ubuntu" target="_blank">Clique aqui para apreder a configurar</a>
 ## PASSO A PASSO
 
+### 04 - Publicacao Registo.br
+
+https://registro.br/
+https://mxtoolbox.com/SuperTool.aspx?action=mx%3alinuxitz.com.br&run=toolpage
+https://ipok.com.br/
+https://gemmail.com.br/gerador-de-registros-spf/
+https://freshping.io
+https://statuspage.freshping.io/52495-linuxitz
+
+
+
+
+### 04 - Checagem
+
 ### 04 - Instalação do Apache
 
 ### 05 - Instalação do Banco de Dados - MariaDB
