@@ -35,7 +35,11 @@ https://www.hscbrasil.com.br/protocolo-imap/#:~:text=Vamos%20partir%20pela%20def
 
 https://blog.saphir.com.br/smtp-o-que-e-e-como-funciona/#:~:text=O%20SMTP%20ou%20Simple%20Mail,mail%20por%20meio%20da%20internet.
 
-**Sugestão de leitura **- https://blog.remontti.com.br/3744 / https://www.tecmint.com/setup-postfix-mail-server-in-ubuntu-debian/ / 
+**Sugestão de leitura **
+
+https://blog.remontti.com.br/3744
+
+https://www.tecmint.com/setup-postfix-mail-server-in-ubuntu-debian/ / 
 
 
 
