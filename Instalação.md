@@ -61,7 +61,10 @@ Digite o MX
 
 Digite o endereco do site
 ![Captura de tela_2021-05-01_23-50-46](https://user-images.githubusercontent.com/61568309/116800616-393f3180-aad9-11eb-8121-e53089149a12.png)
-Crie o SPF
+
+Crie o SPF - Este server para criar regras basicas de seguranca. Quem envia o seu email, quem reencaminha, se vc recebe ou filtra os emails entrantes.
+
+Entre neste site, Leia e veja como configurar e gerar o seu SPF : https://gemmail.com.br/gerador-de-registros-spf/
 ![Captura de tela_2021-05-02_00-00-04](https://user-images.githubusercontent.com/61568309/116800657-84594480-aad9-11eb-9c8b-fb8f75a0ca63.png)
 
 https://registro.br/
