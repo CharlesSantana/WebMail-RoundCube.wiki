@@ -65,4 +65,5 @@ linuxitz.com.br	TXT	"v=spf1 mx a ip4:189.90.47.183 a:gmail-smtp-in.l.google.com 
 
 ### 13-Configurando o primeiro usuário e senha
 
-<a href="https://example.com" target="_blank" rel="noopener"><span>Example Text</span> </a>.
+
+<a href="http://stackoverflow.com" target="_blank">Go</a>
