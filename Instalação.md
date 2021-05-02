@@ -317,6 +317,19 @@ Reinie o servido do apache com este comando **sudo systemctl reload apache2**
 
 ### 12 configurando o RoundCube
 
+![Captura de tela_2021-05-02_03-19-09](https://user-images.githubusercontent.com/61568309/116804506-acef3780-aaf5-11eb-9d0c-bffc6009e3ef.png)
+![Captura de tela_2021-05-02_03-19-31](https://user-images.githubusercontent.com/61568309/116804518-b8426300-aaf5-11eb-8410-f32846368729.png)
+
+![Captura de tela_2021-05-02_03-19-58](https://user-images.githubusercontent.com/61568309/116804531-c6907f00-aaf5-11eb-85ec-c46374363f3e.png)
+![Captura de tela_2021-05-02_03-22-09](https://user-images.githubusercontent.com/61568309/116804538-d60fc800-aaf5-11eb-8f1d-7d483d503478.png)
+![Captura de tela_2021-05-02_03-24-39](https://user-images.githubusercontent.com/61568309/116804555-f2136980-aaf5-11eb-8528-8e1736373b2e.png)
+![Captura de tela_2021-05-02_03-25-14](https://user-images.githubusercontent.com/61568309/116804567-0c4d4780-aaf6-11eb-8b54-33f77ace82b2.png)
+![Captura de tela_2021-05-02_03-25-14](https://user-images.githubusercontent.com/61568309/116804590-474f7b00-aaf6-11eb-8dc8-66c3fd94edfc.png)
+
+
+
+
+
 ### 13-Configurando o primeiro usuário e senha
 
 
