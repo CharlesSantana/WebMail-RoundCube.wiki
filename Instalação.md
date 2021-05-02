@@ -131,15 +131,33 @@ Digite o Seu dominio, mesmo que que vc colocou no seu computador quando vc renom
 
 Se ele não aparecer automaticamente ou se precisar reconfigurar, execute o seguinte comando para iniciá-lo:
 
-sudo dpkg-reconfigure postfix
+**sudo dpkg-reconfigure postfix**
+
 Uma vez instalado o postiix, chegou a hora de verificar a versao 
+
 Digite: **postconf mail_version**
+
 ![Captura de tela_2021-05-02_01-06-35](https://user-images.githubusercontent.com/61568309/116801718-b58a4280-aae2-11eb-8fee-ee7457c0b24d.png)
+
 e ver o status, digite: **sudo systemctl status postfix**
+
 ![Captura de tela_2021-05-02_01-10-02](https://user-images.githubusercontent.com/61568309/116801774-2598c880-aae3-11eb-8102-b9367dd9ff70.png)
 
 
 ### 08- testando o postfix
+Você sabia que o nosso servidor ja esta enviando email?
+entao iremos testá-lo
+**mail**- comando mail seguido do destinatario **charlesassantana@gmail.com** < Tecle Enter >
+Cc: Email do destinatario em copia **charles_santana@hotmail.com** <Tecle Enter>
+Subject: Assunto do email **meu teste de email enviado** < Tecle Enter >
+E para finalizar o envio tecle CTRL+D
+Confira em sua caixa de email o resultado.
+
+![Captura de tela_2021-05-02_01-23-53](https://user-images.githubusercontent.com/61568309/116801949-1fa3e700-aae5-11eb-87f9-4142034858b1.png)
+
+ 
+
+![Captura de tela_2021-05-02_01-18-10](https://user-images.githubusercontent.com/61568309/116801881-59c0b900-aae4-11eb-9e16-a9954fa8e04c.png)
 
 ### 09 instando o decovet
 
