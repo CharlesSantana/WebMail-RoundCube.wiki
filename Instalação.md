@@ -264,25 +264,41 @@ o comando **sudo nano /etc/apache2/sites-available/roundcube.conf** Criara um do
 Cole o seguinte script e deite com as informacoes parq que fique parecicom com a imagem:
 
 <VirtualHost *:80>
+
   ServerName tecmint.com
+
   DocumentRoot /var/www/html/roundcubemail/
 
+
   ErrorLog ${APACHE_LOG_DIR}/roundcube_error.log
+
   CustomLog ${APACHE_LOG_DIR}/roundcube_access.log combined
 
+
   <Directory />
+
     Options FollowSymLinks
+
     AllowOverride All
+
   </Directory>
+
 
   <Directory /var/www/html/roundcubemail/>
+
     Options FollowSymLinks MultiViews
+
     AllowOverride All
+
     Order allow,deny
+
     allow from all
+
   </Directory>
 
+
 </VirtualHost>
+
 
 Deixe parecido com este
 
