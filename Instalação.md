@@ -330,10 +330,36 @@ Reinie o servido do apache com este comando **sudo systemctl reload apache2**
 ![Captura de tela_2021-05-02_03-31-30](https://user-images.githubusercontent.com/61568309/116804662-e96f6300-aaf6-11eb-9918-ae1438f648aa.png)
 ![Captura de tela_2021-05-02_03-32-13](https://user-images.githubusercontent.com/61568309/116804678-02781400-aaf7-11eb-94ef-a82831d9fe13.png)
 
+Apos a instalacao é muito importante deletar a pasta **/installer** de dentro do diretorio da instalacao do email e certificar que a linha
+**enable_installer** do arquivo de configuracao **config.inc.php** esteja desabilitada, caso vocẽ não encontre esta linha de configuracao , a instalacao ja fez isso para vocẽ.
+ Para deletar use o comando: **sudo rm /var/www/html/roundcubemail/installer/ -r**
 
+Se tudo deu certo até aqui, você pode entrar no seu email com o usuario e senha de sua maquina.
 
+http://yourdomain.com/roundcubemail/
+
+![Captura de tela_2021-05-02_14-57-31](https://user-images.githubusercontent.com/61568309/116822716-d1c7c700-ab56-11eb-9db6-8d7197aea957.png)
+
+Veja as telas de Funcionamento
+
+![Captura de tela_2021-05-02_14-59-44](https://user-images.githubusercontent.com/61568309/116822756-0c316400-ab57-11eb-826a-94752d93436d.png)
 
 ### 13-Configurando o primeiro usuário e senha
 
+Bom.. Se este computador ficar na rede vc pode criar mais usuarios para que possam enviar emails,
 
-<a href="http://stackoverflow.com" target="_blank">Go</a>
+entao... Basta criá-los...
+
+**sudo useradd myusername**
+
+![Captura de tela_2021-05-02_15-03-46](https://user-images.githubusercontent.com/61568309/116822866-a72a3e00-ab57-11eb-9e42-75cbfb64b66b.png)
+
+**
+**
+Logo no primeiro acesso pedira algumas informacoes
+![Captura de tela_2021-05-02_15-05-07](https://user-images.githubusercontent.com/61568309/116822896-cf19a180-ab57-11eb-80b0-6e0f800d215c.png)
+
+Termine o Cadastro e pronto deixe o cliente acessar o email pelo Browser de Preferecia.
+
+![Captura de tela_2021-05-02_15-05-56](https://user-images.githubusercontent.com/61568309/116822930-efe1f700-ab57-11eb-881d-3bf667a41108.png)
+
