@@ -52,6 +52,9 @@ caso queira pode digitar **hostnamectl** o resultado sera como ha figura abaixo
 
 ![Captura de tela_2021-05-01_23-33-37](https://user-images.githubusercontent.com/61568309/116800239-be284c00-aad5-11eb-910e-1698883a3120.png)
 
+Um nome de domínio totalmente registrado. Este tutorial utilizará o your_domain durante todo o processo. Você pode comprar um nome de domínio em Registro.br, obter um gratuitamente em https://www.freenom.com/pt/index.html?lang=pt ou usar o registrador de domínios de sua escolha.
+Um registro de DNS de tipo A com o your_domain apontando para o endereço IP público do seu servidor. 
+
 ### 02 - Inserir registros DNS para o domínio.
 De posse com o nome que você já definiu vamos inserir alguns dados no **registro.br**
 Este passo ORIENTA o MTA (POSTFIX) para entenda que seu computador esteja na internet para processar o envio do email
@@ -87,7 +90,7 @@ digite: sudo apt upgrade -y
 ![Captura de tela_2021-05-02_00-17-43](https://user-images.githubusercontent.com/61568309/116800959-02b6e600-aadc-11eb-9ead-6db10d068628.png)
 
 Apos a atualizacao digite:
-
+sudo apt update
 sudo apt install apache2 apache2-utils
 
 ![Captura de tela_2021-05-02_00-29-16](https://user-images.githubusercontent.com/61568309/116801277-a6a19100-aade-11eb-8526-c90e9ace8821.png)
@@ -95,18 +98,28 @@ sudo apt install apache2 apache2-utils
 Pronto Agora vamos para a proxima etapa
 
 ### 05 - Instalação do Banco de Dados - MariaDB
-
+sudo apt update
 sudo apt install mariadb-server mariadb-client
 ![Captura de tela_2021-05-02_00-35-51](https://user-images.githubusercontent.com/61568309/116801254-6e9a4e00-aade-11eb-9f11-99d530c1c5cc.png)
 
 
 ### 6 - Instalação do PHP
+sudo apt update
+sudo apt install apache2 apache2-utils
 
-sudo apt install php7.4
-
-![Captura de tela_2021-05-02_00-29-16](https://user-images.githubusercontent.com/61568309/116801159-7d343580-aadd-11eb-9ae0-c4ab9bc184b8.png)
+![Captura de tela_2021-05-02_00-41-03](https://user-images.githubusercontent.com/61568309/116801320-1fa0e880-aadf-11eb-943d-e5c559d2ac87.png)
 
 ### 04 - Instalando o postfix
+sudo apt update
+sudo apt install mailutils
+Este pacote ira instalar as o POSTFIX e suas dependencias, bem como automaticamente chamara a configuração. 
+![Captura de tela_2021-05-02_00-42-39](https://user-images.githubusercontent.com/61568309/116801335-668ede00-aadf-11eb-8de8-179bd03118ca.png)
+
+Observe que na configuracao do postfiz ira fazr algumas perguntas na tela,
+
+![posrfix](https://user-images.githubusercontent.com/61568309/116801363-a786f280-aadf-11eb-91b9-e59c1d2a3992.png)
+
+![postfixx](https://user-images.githubusercontent.com/61568309/116801366-b2418780-aadf-11eb-8c46-725a9455a54e.png)
 
 ### 08- testando o postfix
 
