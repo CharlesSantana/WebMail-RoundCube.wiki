@@ -306,7 +306,7 @@ Deixe parecido com este
 
 Comando para ativar roundcube.conf como um site padrao. digite: **sudo a2ensite roundcube.conf**
 
-![Captura de tela_2021-05-02_02-58-43](https://user-images.githubusercontent.com/61568309/116804073-546a6b00-aaf2-11eb-8994-2f1058816424.png)
+![Captura de tela_2021-05-02_03-03-49](https://user-images.githubusercontent.com/61568309/116804173-13268b00-aaf3-11eb-888a-1e5cdbf53f0e.png)
 
 Reinie o servido do apache com este comando **sudo systemctl reload apache2**
 
