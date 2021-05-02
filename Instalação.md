@@ -21,6 +21,8 @@ Precisaremos de um domínio valido como **"dominio.com"** poderá então criar u
 
 Uma maquina física ou virtualizada
 
+Tenha sempre em mãos, informacões importantes como: QUAL O MEU IP É PÚPLICO, QUAL O SERÁ DOMÍNIO
+
 Precisaremos Instalar:
 
 Servidor da web Apache, Lighttpd, Nginx, Cherokee ou Hiawatha
@@ -121,17 +123,21 @@ A opção padrão é **Internet Site** Essa é a opção recomendada para este e
 
 Então, pressione TAB e, depois, ENTER. Se você só vir o texto de descrição, pressione TAB para selecionar OK, depois ENTER.
 
-Digite o Seu dominio, mesmo que que vc colocou no seu computador quando vc renomeou e registrou o MX no Registro.br
-
 ![posrfix](https://user-images.githubusercontent.com/61568309/116801363-a786f280-aadf-11eb-91b9-e59c1d2a3992.png)
 
-
+Digite o Seu dominio, mesmo que que vc colocou no seu computador quando vc renomeou e registrou o MX no Registro.br
 
 ![postfixx](https://user-images.githubusercontent.com/61568309/116801366-b2418780-aadf-11eb-8c46-725a9455a54e.png)
 
 Se ele não aparecer automaticamente ou se precisar reconfigurar, execute o seguinte comando para iniciá-lo:
 
 sudo dpkg-reconfigure postfix
+Uma vez instalado o postiix, chegou a hora de verificar a versao 
+Digite: **postconf mail_version**
+![Captura de tela_2021-05-02_01-06-35](https://user-images.githubusercontent.com/61568309/116801718-b58a4280-aae2-11eb-8fee-ee7457c0b24d.png)
+e ver o status, digite: **sudo systemctl status postfix**
+![Captura de tela_2021-05-02_01-10-02](https://user-images.githubusercontent.com/61568309/116801774-2598c880-aae3-11eb-8102-b9367dd9ff70.png)
+
 
 ### 08- testando o postfix
 
