@@ -9,9 +9,7 @@
 **Professor  Paulo Henrique Sousa Barbosa**
 [![GitHub last commit](https://img.shields.io/badge/Professor-Paulo_Henrique_PH-blue?style=&logo=Linux&link=https://https://github.com/agenteph/)](https://github.com/agenteph)
   
-### Instalação de Servidor de Email - WebMail-RoundCube
-
-### Requerimentos Básicos
+### Requerimentos Básicos - Instalação de Servidor de Email - WebMail-RoundCube
 
 Para instalar um server de e-mail precisaremos de algumas especificações...
 
