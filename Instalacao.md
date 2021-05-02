@@ -63,7 +63,7 @@ caso queira pode digitar **hostnamectl** o resultado sera como ha figura abaixo
 
 ![Captura de tela_2021-05-01_23-33-37](https://user-images.githubusercontent.com/61568309/116800239-be284c00-aad5-11eb-910e-1698883a3120.png)
 
-Um nome de domínio totalmente registrado. Este tutorial utilizará o your_domain durante todo o processo. Você pode comprar um nome de domínio em Registro.br, obter um gratuitamente em https://www.freenom.com/pt/index.html?lang=pt ou usar o registrador de domínios de sua escolha.
+Este tutorial utilizará o your_domain durante todo o processo. Você pode comprar um nome de domínio em Registro.br, obter um gratuitamente em https://www.freenom.com/pt/index.html?lang=pt ou usar o registrador de domínios de sua escolha.
 Um registro de DNS de tipo A com o your_domain apontando para o endereço IP público do seu servidor. 
 
 ### 02 - Inserir registros DNS para o domínio.
