@@ -147,19 +147,33 @@ e ver o status, digite: **sudo systemctl status postfix**
 ### 08- testando o postfix
 Você sabia que o nosso servidor ja esta enviando email?
 entao iremos testá-lo
+
+Digite : **telnet gmail-smtp-in.l.google.com 25**
+
+aqui iremos testar um Server Smtp disponivel do Google na porta 25 e o resultado resolve a tela abaixo.
+
+![Captura de tela_2021-05-02_01-35-30](https://user-images.githubusercontent.com/61568309/116802121-c9d03e80-aae6-11eb-8163-0bbe9e9982a8.png)
+
+para sair desta tela precione <ESC> e <ENTER> algumas vezes.
+
+Sabemos que ele esta conectanndo agora vamos enviar um email.
+
 **mail**- comando mail seguido do destinatario **charlesassantana@gmail.com** < Tecle Enter >
+
 Cc: Email do destinatario em copia **charles_santana@hotmail.com** <Tecle Enter>
+
 Subject: Assunto do email **meu teste de email enviado** < Tecle Enter >
+
 E para finalizar o envio tecle CTRL+D
-Confira em sua caixa de email o resultado.
-
-![Captura de tela_2021-05-02_01-23-53](https://user-images.githubusercontent.com/61568309/116801949-1fa3e700-aae5-11eb-87f9-4142034858b1.png)
-
- 
 
 ![Captura de tela_2021-05-02_01-18-10](https://user-images.githubusercontent.com/61568309/116801881-59c0b900-aae4-11eb-9e16-a9954fa8e04c.png)
 
-### 09 instando o decovet
+Confira em sua caixa de email o resultado.
+
+![Captura de tela_2021-05-02_01-23telnet gmail-smtp-in.l.google.com 25-53](https://user-images.githubusercontent.com/61568309/116801949-1fa3e700-aae5-11eb-87f9-4142034858b1.png)
+![Captura de tela_2021-05-02_01-23-53](https://user-images.githubusercontent.com/61568309/116802051-16ffe080-aae6-11eb-8a6a-15ee3569c293.png)
+
+### 09 instando o Decovet
 
 ### 10 instando o Rpundcube
 
