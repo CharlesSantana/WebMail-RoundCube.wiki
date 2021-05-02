@@ -171,7 +171,7 @@ E para finalizar o envio tecle CTRL+D
 Confira em sua caixa de email o resultado.
 
 ![Captura de tela_2021-05-02_01-23telnet gmail-smtp-in.l.google.com 25-53](https://user-images.githubusercontent.com/61568309/116801949-1fa3e700-aae5-11eb-87f9-4142034858b1.png)
-![Captura de tela_2021-05-02_01-23-53](https://user-images.githubusercontent.com/61568309/116802051-16ffe080-aae6-11eb-8a6a-15ee3569c293.png)
+![Captura de tela_2021-05-02_01-30-16](https://user-images.githubusercontent.com/61568309/116802181-4fec8500-aae7-11eb-8164-6924a3219ec7.png)
 
 ### 09 instando o Decovet
 
