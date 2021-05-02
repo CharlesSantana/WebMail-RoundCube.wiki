@@ -87,6 +87,7 @@ digite: sudo apt upgrade -y
 ![Captura de tela_2021-05-02_00-17-43](https://user-images.githubusercontent.com/61568309/116800959-02b6e600-aadc-11eb-9ead-6db10d068628.png)
 
 Apos a atualizacao digite:
+
 sudo apt install apache2 apache2-utils
 
 ![Captura de tela_2021-05-02_00-29-16](https://user-images.githubusercontent.com/61568309/116801277-a6a19100-aade-11eb-8526-c90e9ace8821.png)
@@ -100,6 +101,7 @@ sudo apt install mariadb-server mariadb-client
 
 
 ### 6 - Instalação do PHP
+
 sudo apt install php7.4
 
 ![Captura de tela_2021-05-02_00-29-16](https://user-images.githubusercontent.com/61568309/116801159-7d343580-aadd-11eb-9ae0-c4ab9bc184b8.png)
