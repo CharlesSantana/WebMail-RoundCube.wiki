@@ -11,7 +11,7 @@
   
 ### Instalação de Servidor de Email - WebMail-RoundCube
 
-03-Publicação no Registo.br
+### 03-Publicação no Registo.br
 
 Primeiro passo sera definir o nome do host FQDN ( Fully Qualified Domain Name ) qualificado, que servira para identificar tanto a maquina quanto apontar para as configuracoes do server que sera criado. Basicamente o termo é mudar o nome da maquina
 
