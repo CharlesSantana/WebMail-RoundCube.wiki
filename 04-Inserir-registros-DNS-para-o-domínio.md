@@ -11,7 +11,7 @@
   
 ### Instalação de Servidor de Email - WebMail-RoundCube
 
-###04-Inserir registros DNS para o domínio
+### 04-Inserir registros DNS para o domínio
 
 De posse com o nome que você já definiu vamos inserir alguns dados no **registro.br**
 Este passo ORIENTA o MTA (POSTFIX) para entenda que seu computador esteja na internet para processar o envio do email
