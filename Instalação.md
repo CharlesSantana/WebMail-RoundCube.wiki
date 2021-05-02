@@ -65,5 +65,4 @@ linuxitz.com.br	TXT	"v=spf1 mx a ip4:189.90.47.183 a:gmail-smtp-in.l.google.com 
 
 ### 13-Configurando o primeiro usuário e senha
 
-
-<a href="https://google.com" rel="nofollow noopener noreferrer" target="_blank">http://google.com</a>
+<a href="https://stackoverflow.com/questions/4425198/markdown-target-blank#answer-4705645" rel="nofollow noopener noreferrer" target="_blank">markdown target = "_ blank"</a>
