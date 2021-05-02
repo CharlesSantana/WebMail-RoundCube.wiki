@@ -175,12 +175,14 @@ Confira em sua caixa de email o resultado.
 
 ### 09 instando o Decovet
 
+sudo apt update
+
 sudo apt install dovecot-imapd dovecot-pop3d
 
 ![Captura de tela_2021-05-02_01-43-31](https://user-images.githubusercontent.com/61568309/116802260-e02aca00-aae7-11eb-88f5-30f125e7ea4b.png)
 
 para restartar o serviço digite **sudo systemctl restart dovecot** ou **sudo service dovecot restart**
-
+sudo apt update
 ![Captura de tela_2021-05-02_01-49-28](https://user-images.githubusercontent.com/61568309/116802411-cb026b00-aae8-11eb-8b73-4603b926c6c7.png)
 
 Veja o Status do DECOVET **sudo service dovecot status**
