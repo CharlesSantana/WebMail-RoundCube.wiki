@@ -11,10 +11,15 @@
   
 ### Instalação de Servidor de Email - WebMail-RoundCube
  
+<div id="tips">Useful Tips Section</div> <!-- crie um ID para a div ou span -->
+Ou com outro link:
+
+<div id="tips">Useful Tips Section</div>
+Chamando outro link para a posição da div ou do link anterior:
+
+<a href="#tips">Visit the Useful Tips Section</a> <!-- Utilize esta Id com # no link para ir até este local -->
 
 
-
-<a href="https://github.com/CharlesSantana/WebMail-RoundCube/wiki/Instala%C3%A7%C3%A3o/#topico1">08- testando o postfix</a>
 
 
 
@@ -395,4 +400,7 @@ https://statuspage.freshping.io/52495-linuxitz
 
 Espero que esteja feliz com seu novo email
 
+
+
+<a href="#tips">Visit the Useful Tips Section</a> <!-- Utilize esta Id com # no link para ir até este local -->
 
