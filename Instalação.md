@@ -28,7 +28,8 @@ https://freshping.io
 https://statuspage.freshping.io/52495-linuxitz
 
 
-
+linuxitz.com.br	MX	10 email.linuxitz.com.br
+linuxitz.com.br	TXT	"v=spf1 mx a ip4:189.90.47.183 a:gmail-smtp-in.l.google.com include:google.com ~all"
 
 ### 04 - Checagem
 
