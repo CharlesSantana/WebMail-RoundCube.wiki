@@ -16,7 +16,6 @@ Neste WIKI instalaremos o Servidor de E-mail, utilizando <a href="https://github
 
 Acompanhe a instalação de um servidor webmail funcional.
 
-Clique aqui (https://github.com/CharlesSantana/WebMail-RoundCube/wiki)
 <ol>
 <li><a href="https://github.com/CharlesSantana/WebMail-RoundCube/wiki/01-Conceitos">Conceitos</a></li>
 <li><a href="https://github.com/CharlesSantana/WebMail-RoundCube/wiki/02-Requisitos-B%C3%A1sicos">Requisitos Básicos</a></li>
