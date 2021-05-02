@@ -54,6 +54,8 @@ caso queira pode digitar **hostnamectl** o resultado sera como ha figura abaixo
 
 ### 02 - Inserir registros DNS para o domínio.
 De posse com o nome que você já definiu vamos inserir alguns dados no **registro.br**
+Este passo ORIENTA o MTA (POSTFIX) para entenda que seu computador esteja na internet para processar o envio do email
+
 ![Captura de tela_2021-05-01_23-46-23](https://user-images.githubusercontent.com/61568309/116800686-bf5b7800-aad9-11eb-9ef3-969e071f5232.png)
 
 Digite o MX
@@ -78,6 +80,16 @@ https://freshping.io
 https://statuspage.freshping.io/52495-linuxitz
 
 ### 04 - Instalação do Apache
+Antes de Efetuar a instalação do apache, atualize.
+digite: sudo apt update -y
+![Captura de tela_2021-05-02_00-17-24](https://user-images.githubusercontent.com/61568309/116800956-f894e780-aadb-11eb-8d92-ac8d25c4c198.png)
+digite: sudo apt upgrade -y
+![Captura de tela_2021-05-02_00-17-43](https://user-images.githubusercontent.com/61568309/116800959-02b6e600-aadc-11eb-9ead-6db10d068628.png)
+
+Apos a atualizacao digite:
+
+sudo apt install apache2 apache2-utils mariadb-server mariadb-client php7.4 libapache2-mod-php7.4 php7.4-mysql php-net-ldap2 php-net-ldap3 php-imagick php7.4-common php7.4-gd php7.4-imap php7.4-json php7.4-curl php7.4-zip php7.4-xml php7.4-mbstring php7.4-bz2 php7.4-intl php7.4-gmp php-net-smtp php-mail-mime php-net-idna2 mailutils
+![Captura de tela_2021-05-02_00-23-10](https://user-images.githubusercontent.com/61568309/116801054-b3bd8080-aadc-11eb-9d43-79ee283641a8.png)
 
 ### 05 - Instalação do Banco de Dados - MariaDB
 
