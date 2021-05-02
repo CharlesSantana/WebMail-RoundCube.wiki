@@ -35,13 +35,25 @@ Usaremos o Ubuntu Server Core 20.04 <a href="https://github.com/CharlesSantana/L
 
 ## OBSERVAÇÃO
 **Em noso Case usaremos: PHP 7,2 - MariaDB - Postfix - Decovet - RoundCube ( mais atual )**
+**Tenha em mente que você devera definir o nome de seu dominio em sua maquina, e possuir um registro.br para publicação.**
 
 ### 01 - Publicacao Registo.br
 
-
+Primeiro passo sera definir o nome do host FQDN ( Fully Qualified Domain Name ) qualificado, que servira para identificar tanto a maquina quanto apontar para as configuracoes do server que sera criado. Basicamente o termo é mudar o nome da maquina
+Digite: sudo hostnamectl set-hostname nomedoserver.com.
 
 ![mudar nome da maquina](https://user-images.githubusercontent.com/61568309/116800087-43126600-aad4-11eb-8e7e-2125aad23cdb.png)
 
+apos mudar o nome da maquina verifique digitando nano /etc/hostname
+
+![hostname](https://user-images.githubusercontent.com/61568309/116800223-79041a00-aad5-11eb-9ff2-bae822bb7c1d.png)
+
+caso queira pode digitar hostnamectl o resultado sera como ha figura abaixo
+
+![Captura de tela_2021-05-01_23-33-37](https://user-images.githubusercontent.com/61568309/116800239-be284c00-aad5-11eb-910e-1698883a3120.png)
+
+### 02 - Inserir registros DNS para o domínio.
+De posse com o nome que vc ja definiu
 
 https://registro.br/
 https://mxtoolbox.com/SuperTool.aspx?action=mx%3alinuxitz.com.br&run=toolpage
