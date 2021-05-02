@@ -40,20 +40,28 @@ Usaremos o Ubuntu Server Core 20.04 <a href="https://github.com/CharlesSantana/L
 ### 01 - Publicacao Registo.br
 
 Primeiro passo sera definir o nome do host FQDN ( Fully Qualified Domain Name ) qualificado, que servira para identificar tanto a maquina quanto apontar para as configuracoes do server que sera criado. Basicamente o termo é mudar o nome da maquina
-Digite: sudo hostnamectl set-hostname nomedoserver.com.
+Digite: **sudo hostnamectl set-hostname nomedoserver.com.**
 
 ![mudar nome da maquina](https://user-images.githubusercontent.com/61568309/116800087-43126600-aad4-11eb-8e7e-2125aad23cdb.png)
 
-apos mudar o nome da maquina verifique digitando nano /etc/hostname
+Após mudar o nome da maquina verifique, se realmente foi alterada, digitando **nano /etc/hostname**
 
 ![hostname](https://user-images.githubusercontent.com/61568309/116800223-79041a00-aad5-11eb-9ff2-bae822bb7c1d.png)
 
-caso queira pode digitar hostnamectl o resultado sera como ha figura abaixo
+caso queira pode digitar **hostnamectl** o resultado sera como ha figura abaixo
 
 ![Captura de tela_2021-05-01_23-33-37](https://user-images.githubusercontent.com/61568309/116800239-be284c00-aad5-11eb-910e-1698883a3120.png)
 
 ### 02 - Inserir registros DNS para o domínio.
-De posse com o nome que vc ja definiu
+De posse com o nome que você já definiu vamos inserir alguns dados no **registro.br**
+Digite o MX
+
+![Captura de tela_2021-05-01_23-49-36](https://user-images.githubusercontent.com/61568309/116800613-32182380-aad9-11eb-99f2-0247ff9a02e3.png)
+Digite o endereco do site
+
+![Captura de tela_2021-05-01_23-50-46](https://user-images.githubusercontent.com/61568309/116800616-393f3180-aad9-11eb-8121-e53089149a12.png)
+Crie o SPF
+![Captura de tela_2021-05-02_00-00-04](https://user-images.githubusercontent.com/61568309/116800657-84594480-aad9-11eb-9c8b-fb8f75a0ca63.png)
 
 https://registro.br/
 https://mxtoolbox.com/SuperTool.aspx?action=mx%3alinuxitz.com.br&run=toolpage
