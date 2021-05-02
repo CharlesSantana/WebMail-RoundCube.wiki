@@ -87,9 +87,9 @@ digite: sudo apt upgrade -y
 ![Captura de tela_2021-05-02_00-17-43](https://user-images.githubusercontent.com/61568309/116800959-02b6e600-aadc-11eb-9ead-6db10d068628.png)
 
 Apos a atualizacao digite:
+sudo apt install apache2 apache2-utils
 
-sudo apt install apache2 apache2-utils mariadb-server mariadb-client php7.4 libapache2-mod-php7.4 php7.4-mysql php-net-ldap2 php-net-ldap3 php-imagick php7.4-common php7.4-gd php7.4-imap php7.4-json php7.4-curl php7.4-zip php7.4-xml php7.4-mbstring php7.4-bz2 php7.4-intl php7.4-gmp php-net-smtp php-mail-mime php-net-idna2 mailutils
-![Captura de tela_2021-05-02_00-29-16](https://user-images.githubusercontent.com/61568309/116801159-7d343580-aadd-11eb-9ae0-c4ab9bc184b8.png)
+![Captura de tela_2021-05-02_00-29-16](https://user-images.githubusercontent.com/61568309/116801277-a6a19100-aade-11eb-8526-c90e9ace8821.png)
 
 Pronto Agora vamos para a proxima etapa
 
