@@ -28,13 +28,12 @@ O **RoundCube** é um cliente de e-mail IMAP, gratuito que é baseado em uma int
 Por padrão, o protocolo IMAP utiliza a porta 143 na transferência simples de mensagens ou 993 em conexões criptografadas via SSL. A utilização dessa porta é recomendada para evitar o alto volume de mensagens de spam.
 
 Uma das principais características do protocolo é manter as mensagens no servidor, ou seja, ao acessá-la por meio do software cliente, os e-mails descarregados não são apagados. Além disso, todas as mensagens são controladas por flags. Dessa maneira, há um eficiente controle de status, que permanece o mesmo em todos os dispositivos que acessarem a conta. 
+
 https://www.hscbrasil.com.br/protocolo-imap/#:~:text=Vamos%20partir%20pela%20defini%C3%A7%C3%A3o%3A%20IMAP,mails%20e%20o%20software%20cliente.&text=Uma%20das%20principais%20caracter%C3%ADsticas%20do,mails%20descarregados%20n%C3%A3o%20s%C3%A3o%20apagados.
 
 **SMPT**- O SMTP ou Simple Mail Transfer Protocol, que em português significa Protocolo Simples de Transferência de Correio”, é uma convenção padrão dedicada ao envio de e-mail por meio da internet. A partir de 2013, as operadoras e provedores de internet do Brasil deixaram de usar a 25 e passaram a operar com a 587, com a intenção de diminuir a quantidade de spans.
 
 https://blog.saphir.com.br/smtp-o-que-e-e-como-funciona/#:~:text=O%20SMTP%20ou%20Simple%20Mail,mail%20por%20meio%20da%20internet.
-
-
 
 **Sugestão de leitura **- https://blog.remontti.com.br/3744 / https://www.tecmint.com/setup-postfix-mail-server-in-ubuntu-debian/ / 
 
