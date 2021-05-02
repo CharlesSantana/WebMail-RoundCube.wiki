@@ -38,6 +38,11 @@ Usaremos o Ubuntu Server Core 20.04 <a href="https://github.com/CharlesSantana/L
 
 ### 01 - Publicacao Registo.br
 
+
+
+![mudar nome da maquina](https://user-images.githubusercontent.com/61568309/116800087-43126600-aad4-11eb-8e7e-2125aad23cdb.png)
+
+
 https://registro.br/
 https://mxtoolbox.com/SuperTool.aspx?action=mx%3alinuxitz.com.br&run=toolpage
 https://ipok.com.br/
