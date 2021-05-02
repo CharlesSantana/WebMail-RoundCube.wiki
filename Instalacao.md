@@ -50,6 +50,7 @@ Usaremos o Ubuntu Server Core 20.04 <a href="https://github.com/CharlesSantana/L
 ### 01 - Publicacao Registo.br
 
 Primeiro passo sera definir o nome do host FQDN ( Fully Qualified Domain Name ) qualificado, que servira para identificar tanto a maquina quanto apontar para as configuracoes do server que sera criado. Basicamente o termo é mudar o nome da maquina
+
 Digite: **sudo hostnamectl set-hostname nomedoserver.com.**
 
 ![mudar nome da maquina](https://user-images.githubusercontent.com/61568309/116800087-43126600-aad4-11eb-8e7e-2125aad23cdb.png)
