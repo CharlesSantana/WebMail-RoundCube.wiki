@@ -18,6 +18,12 @@ Para instalar um server de e-mail precisaremos de algumas especificações...
 03 - Usaremos o Ubuntu Server Core 20.04 <a href="https://github.com/CharlesSantana/Linux/wiki/01-Instala%C3%A7%C3%A3o-de-Server-Linux-Ubuntu" target="_blank">Clique aqui para apreder a configurar</a>
 ## PASSO A PASSO
 
+### PASSO A PASSO
+Servidor da web Apache, Lighttpd, Nginx, Cherokee ou Hiawatha
+PHP versão 5.4.1 ou superior e <8.0
+MySQL, PostgreSQL, SQLite, MSSQL ou banco de dados Oracle
+Servidor SMTP e servidor IMAP com suporte IMAP4 rev1
+
 ### 04 - Publicacao Registo.br
 
 https://registro.br/
