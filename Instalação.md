@@ -69,20 +69,24 @@ Digite o MX
 Digite o endereco do site
 ![Captura de tela_2021-05-01_23-50-46](https://user-images.githubusercontent.com/61568309/116800616-393f3180-aad9-11eb-8121-e53089149a12.png)
 
-Crie o SPF - Este server para criar regras basicas de seguranca. Quem envia o seu email, quem reencaminha, se vc recebe ou filtra os emails entrantes.
+Crie o SPF - Este serve para criar regras básicas de segurança. Quem envia o seu email, quem reencaminha, se vc recebe ou filtra os emails entrantes, e de pendendo evita a vc entar em listas de Spans..
 
 Entre neste site, Leia e veja como configurar e gerar o seu SPF : https://gemmail.com.br/gerador-de-registros-spf/
 ![Captura de tela_2021-05-02_00-00-04](https://user-images.githubusercontent.com/61568309/116800657-84594480-aad9-11eb-9c8b-fb8f75a0ca63.png)
-Geralmente apos uma ou duas horas todos as informacoes estarão migradas na web para vc pesquisar.
+Geralmente após uma ou duas horas todos as informações estarão migradas na web para vc pesquisar.
 
 ### 04 - Checagem
+**Spanhaus** - ver se seu ip esta listado como perigoso - https://check.spamhaus.org/
+
+**SpanRats** - outro verificador de analisa se seu ip esta listado como SPAN - https://www.spamrats.com/removal.php
 
 Cheque as informacoes do seu site aqui, nestes links...
-https://mxtoolbox.com/SuperTool.aspx?action=mx%3alinuxitz.com.br&run=toolpage
-https://ipok.com.br/
-https://gemmail.com.br/gerador-de-registros-spf/
-https://freshping.io
-https://statuspage.freshping.io/52495-linuxitz
+
+**Mxtoolbox** -Site de Analise e Ferramentas para dominios- https://mxtoolbox.com/SuperTool.aspx?action=mx%3alinuxitz.com.br&run=toolpage
+
+**ipok** -Site de Analise e Ferramentas para dominios- https://ipok.com.br/
+
+**gemmail**-Gerador de Regra SPF para ser inserido no Contexto TXT do Registo.br -  https://gemmail.com.br/gerador-de-registros-spf/
 
 ### 04 - Instalação do Apache
 Antes de Efetuar a instalação do apache, atualize.
@@ -91,13 +95,13 @@ digite: sudo apt update -y
 digite: sudo apt upgrade -y
 ![Captura de tela_2021-05-02_00-17-43](https://user-images.githubusercontent.com/61568309/116800959-02b6e600-aadc-11eb-9ead-6db10d068628.png)
 
-Apos a atualizacao digite:
+Apos a atualização digite:
 sudo apt update
 sudo apt install apache2 apache2-utils
 
 ![Captura de tela_2021-05-02_00-29-16](https://user-images.githubusercontent.com/61568309/116801277-a6a19100-aade-11eb-8526-c90e9ace8821.png)
 
-Pronto Agora vamos para a proxima etapa
+Pronto Agora vamos para a próxima etapa
 
 ### 05 - Instalação do Banco de Dados - MariaDB
 sudo apt update
@@ -114,7 +118,9 @@ sudo apt install apache2 apache2-utils
 ### 04 - Instalando o postfix
 sudo apt update
 sudo apt install mailutils
+
 Este pacote ira instalar as o POSTFIX e suas dependencias, bem como automaticamente chamara a configuração. 
+
 ![Captura de tela_2021-05-02_00-42-39](https://user-images.githubusercontent.com/61568309/116801335-668ede00-aadf-11eb-8de8-179bd03118ca.png)
 
 Observe que na configuracao do postfiz ira fazr algumas perguntas na tela.
@@ -133,7 +139,7 @@ Se ele não aparecer automaticamente ou se precisar reconfigurar, execute o segu
 
 **sudo dpkg-reconfigure postfix**
 
-Uma vez instalado o postiix, chegou a hora de verificar a versao 
+Uma vez instalado o postifix, chegou a hora de verificar a versão 
 
 Digite: **postconf mail_version**
 
@@ -171,6 +177,7 @@ E para finalizar o envio tecle CTRL+D
 Confira em sua caixa de email o resultado.
 
 ![Captura de tela_2021-05-02_01-23telnet gmail-smtp-in.l.google.com 25-53](https://user-images.githubusercontent.com/61568309/116801949-1fa3e700-aae5-11eb-87f9-4142034858b1.png)
+
 ![Captura de tela_2021-05-02_01-30-16](https://user-images.githubusercontent.com/61568309/116802181-4fec8500-aae7-11eb-8164-6924a3219ec7.png)
 
 ### 09 instando o Decovet
@@ -222,6 +229,8 @@ No Terminal usuário digite **sudo mysql -u root** isso fara com que entre em mo
 
 Na tela que segue, como mostrado acima insira as informacoes abaixo
 
+Caso precise, mude a senha e usuário do bando de dados no momento da configuração.
+
 PARA CRIAR BANCO DE DADOS INSIRA E DÊ UM ENTER
 
 **CREATE DATABASE roundcube DEFAULT CHARACTER SET utf8 COLLATE utf8_general_ci;**
@@ -240,15 +249,15 @@ PARA ATUALIZAR OS PREVILEGIOS DO BANCO USE
 
 PARA SAIR DIGITE
 
-****quit;
+**quit;**
 
 **Agora importe as tabelas para o BANCO DE DADOS, executando o comando:**
 
 **sudo mysql roundcube </home/master/web/roundcubemail/SQL/mysql.initial.sql**
 
-Lembre-se, caso vocẽ use as configuracoes acima, tome nota:
+Lembre-se, caso vocẽ use as configurações acima, tome nota:
 **Banco de Dados = roundcube**
-**Usuario = roundcubeuser@localhost**
+**Usuário = roundcubeuser@localhost**
 **Senha = password**
 
 ### 11 Configurando o Apache
@@ -258,14 +267,15 @@ Digite no terminal **sudo nano /etc/apache2/sites-available/roundcube.conf**
 
 ![Captura de tela_2021-05-02_02-48-45](https://user-images.githubusercontent.com/61568309/116803827-fe48f800-aaf0-11eb-89b7-23108e4e1652.png)
 
-isso criara um arquivo roundcube.conf, para que possamos também habilitar como padrao de leitura do apache criando um VirtualHost coexistindo todos os sites com a mesma porta rodando em um mesmo servico.
+isso criara um arquivo roundcube.conf, para que possamos também habilitar como padrão de leitura do apache criando um VirtualHost coexistindo todos os sites com a mesma porta rodando em um mesmo servico.
 
 o comando **sudo nano /etc/apache2/sites-available/roundcube.conf** Criara um documento fazio!
-Cole o seguinte script e deite com as informacoes parq que fique parecicom com a imagem:
+Cole o seguinte script e deite com as informações para que fique parecido com a imagem:
+*Lembre-se vc devera alterar o caminho da pasta, pois neste Wiki, nossa pasta esta localizada em /home/master/web/roundcubemail*
 
 <VirtualHost *:80>
 
-  ServerName tecmint.com
+  ServerName seudominio.com
 
   DocumentRoot /var/www/html/roundcubemail/
 
@@ -313,8 +323,6 @@ Reinie o servido do apache com este comando **sudo systemctl reload apache2**
 
 ![Captura de tela_2021-05-02_03-03-49](https://user-images.githubusercontent.com/61568309/116804173-13268b00-aaf3-11eb-888a-1e5cdbf53f0e.png)
 
-
-
 ### 12 configurando o RoundCube
 
 ![Captura de tela_2021-05-02_03-19-09](https://user-images.githubusercontent.com/61568309/116804506-acef3780-aaf5-11eb-9d0c-bffc6009e3ef.png)
@@ -330,13 +338,15 @@ Reinie o servido do apache com este comando **sudo systemctl reload apache2**
 ![Captura de tela_2021-05-02_03-31-30](https://user-images.githubusercontent.com/61568309/116804662-e96f6300-aaf6-11eb-9918-ae1438f648aa.png)
 ![Captura de tela_2021-05-02_03-32-13](https://user-images.githubusercontent.com/61568309/116804678-02781400-aaf7-11eb-94ef-a82831d9fe13.png)
 
-Apos a instalacao é muito importante deletar a pasta **/installer** de dentro do diretorio da instalacao do email e certificar que a linha
-**enable_installer** do arquivo de configuracao **config.inc.php** esteja desabilitada, caso vocẽ não encontre esta linha de configuracao , a instalacao ja fez isso para vocẽ.
+Apos a instalação é muito importante deletar a pasta **/installer** de dentro do diretório da instalacao do email e certificar que a linha
+**enable_installer** do arquivo de configuração **config.inc.php** esteja desabilitada, caso você não encontre esta linha de configuração , a instalação ja fez isso para vocẽ.
  Para deletar use o comando: **sudo rm /var/www/html/roundcubemail/installer/ -r**
 
 Se tudo deu certo até aqui, você pode entrar no seu email com o usuario e senha de sua maquina.
 
-http://yourdomain.com/roundcubemail/
+http://seudominio.com/roundcubemail/
+
+** OBS.: - se nao deu certp e uma olhadinha no arquivo roundcube.conf que foi criado acima, pois tive problemas ao acessar por causa do caminho.**
 
 ![Captura de tela_2021-05-02_14-57-31](https://user-images.githubusercontent.com/61568309/116822716-d1c7c700-ab56-11eb-9db6-8d7197aea957.png)
 
@@ -348,18 +358,18 @@ Veja as telas de Funcionamento
 
 Bom.. Se este computador ficar na rede vc pode criar mais usuarios para que possam enviar emails,
 
-entao... Basta criá-los...
+então... Basta criá-los...
 
-**sudo useradd myusername**
+**sudo useradd nomedousuario**
+**sudo passwd nomedousuario**
 
 ![Captura de tela_2021-05-02_15-03-46](https://user-images.githubusercontent.com/61568309/116822866-a72a3e00-ab57-11eb-9e42-75cbfb64b66b.png)
 
-**
-**
-Logo no primeiro acesso pedira algumas informacoes
+Logo no primeiro acesso pedira algumas informações
+
 ![Captura de tela_2021-05-02_15-05-07](https://user-images.githubusercontent.com/61568309/116822896-cf19a180-ab57-11eb-80b0-6e0f800d215c.png)
 
-Termine o Cadastro e pronto deixe o cliente acessar o email pelo Browser de Preferecia.
+Termine o Cadastro e pronto deixe o cliente acessar o e-mail pelo Browser de Preferencia.
 
 ![Captura de tela_2021-05-02_15-05-56](https://user-images.githubusercontent.com/61568309/116822930-efe1f700-ab57-11eb-881d-3bf667a41108.png)
 
