@@ -2,7 +2,8 @@
 **Núcleo de Tecnologia (link git)**
 **Disciplina: Laboratorio de Redes - Codigo Livre**
 
-**Professor  Paulo Henrique Sousa Barbosa (https://github.com/agenteph/)**
+**Professor  Paulo Henrique Sousa Barbosa**
+[![GitHub last commit](https://img.shields.io/badge/Professor-Paulo_Henrique_PH-red?style=&logo=Github&link=https://https://github.com/agenteph/)](https://github.com/agenteph)
  
 ### Instalação de Servidor de Email - WebMail-RoundCube
 
