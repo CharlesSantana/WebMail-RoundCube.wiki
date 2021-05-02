@@ -14,14 +14,23 @@
 
 Neste WIKI instalaremos o Servidor de E-mail, utilizando <a href="https://github.com/CharlesSantana/WebMail-RoundCube/wiki/Conceitos">POSTFIX E DECOVET</a>  
 
-Acompanhe a instalacao de um servidor webmail funcional.
+Acompanhe a instalação de um servidor webmail funcional.
 
 Clique aqui (https://github.com/CharlesSantana/WebMail-RoundCube/wiki)
 <ol>
+<li><a href="https://github.com/CharlesSantana/WebMail-RoundCube/wiki/01-Conceitos">Conceitos</a></li>
+<li><a href="https://github.com/CharlesSantana/WebMail-RoundCube/wiki/02-Requisitos-B%C3%A1sicos">Requisitos Básicos</a></li>
+<li><a href="https://github.com/CharlesSantana/WebMail-RoundCube/wiki/03-Publica%C3%A7%C3%A3o-no-Registo.br">Publicação no Registo.br</a></li>
+<li><a href="https://github.com/CharlesSantana/WebMail-RoundCube/wiki/04-Inserir-registros-DNS-para-o-dom%C3%ADnio">nserir registros DNS para o domínio</a></li>
 <li><a href="https://github.com/CharlesSantana/WebMail-RoundCube/wiki/Conceitos">Conceitos</a></li>
 <li><a href="https://github.com/CharlesSantana/WebMail-RoundCube/wiki/Conceitos#IMAP">Requerimentos</a></li>
 <li><a href="#todo">Instalacao</a></li>
 <li><a href="#image-copyright-claims">Image Copyright Claims</a></li>
+<li><a href="https://github.com/CharlesSantana/WebMail-RoundCube/wiki/Conceitos">Conceitos</a></li>
+<li><a href="https://github.com/CharlesSantana/WebMail-RoundCube/wiki/Conceitos#IMAP">Requerimentos</a></li>
+<li><a href="#todo">Instalacao</a></li>
+<li><a href="#image-copyright-claims">Image Copyright Claims</a></li>
+
 </ol>
 
 
