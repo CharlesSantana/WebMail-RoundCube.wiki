@@ -66,19 +66,16 @@ Crie o SPF - Este server para criar regras basicas de seguranca. Quem envia o se
 
 Entre neste site, Leia e veja como configurar e gerar o seu SPF : https://gemmail.com.br/gerador-de-registros-spf/
 ![Captura de tela_2021-05-02_00-00-04](https://user-images.githubusercontent.com/61568309/116800657-84594480-aad9-11eb-9c8b-fb8f75a0ca63.png)
+Geralmente apos uma ou duas horas todos as informacoes estarão migradas na web para vc pesquisar.
 
-https://registro.br/
+### 04 - Checagem
+
+Cheque as informacoes do seu site aqui, nestes links...
 https://mxtoolbox.com/SuperTool.aspx?action=mx%3alinuxitz.com.br&run=toolpage
 https://ipok.com.br/
 https://gemmail.com.br/gerador-de-registros-spf/
 https://freshping.io
 https://statuspage.freshping.io/52495-linuxitz
-
-
-linuxitz.com.br	MX	10 email.linuxitz.com.br
-linuxitz.com.br	TXT	"v=spf1 mx a ip4:189.90.47.183 a:gmail-smtp-in.l.google.com include:google.com ~all"
-
-### 04 - Checagem
 
 ### 04 - Instalação do Apache
 
