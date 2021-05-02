@@ -222,25 +222,25 @@ No Terminal usuário digite **sudo mysql -u root** isso fara com que entre em mo
 
 Na tela que segue, como mostrado acima insira as informacoes abaixo
 
-**PARA CRIAR BANCO DE DADOS INSIRA E DÊ UM ENTER**
+PARA CRIAR BANCO DE DADOS INSIRA E DÊ UM ENTER
 
-CREATE DATABASE roundcube DEFAULT CHARACTER SET utf8 COLLATE utf8_general_ci;
+**CREATE DATABASE roundcube DEFAULT CHARACTER SET utf8 COLLATE utf8_general_ci;**
 
-**PARA CRIAR UM USUARIO INSIRA. OBSERVE QUE VC PRECISARA MUDAR O PASSWORD**
+PARA CRIAR UM USUARIO INSIRA. OBSERVE QUE VC PRECISARA MUDAR O PASSWORD
 
-CREATE USER roundcubeuser@localhost IDENTIFIED BY 'password';
+**CREATE USER roundcubeuser@localhost IDENTIFIED BY 'password';**
 
-**PARA DAR PERMISSAO AO BANCO DE DADOS PARA O USUARIO, INSIRA**
+PARA DAR PERMISSAO AO BANCO DE DADOS PARA O USUARIO, INSIRA
 
-GRANT ALL PRIVILEGES ON roundcube.* TO roundcubeuser@localhost;
+**GRANT ALL PRIVILEGES ON roundcube.* TO roundcubeuser@localhost;**
 
-**PARA ATUALIZAR OS PREVILEGIOS DO BANCO USE**
+PARA ATUALIZAR OS PREVILEGIOS DO BANCO USE
 
-flush privileges;
+**flush privileges;**
 
-**PARA SAIR DIGITE***
+PARA SAIR DIGITE
 
-quit;
+****quit;
 
 **Agora importe as tabelas para o BANCO DE DADOS, executando o comando:**
 
