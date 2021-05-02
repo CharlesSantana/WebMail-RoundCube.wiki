@@ -232,7 +232,7 @@ PARA CRIAR UM USUARIO INSIRA. OBSERVE QUE VC PRECISARA MUDAR O PASSWORD
 
 PARA DAR PERMISSAO AO BANCO DE DADOS PARA O USUARIO, INSIRA
 
-**GRANT ALL PRIVILEGES ON roundcube.'*' TO roundcubeuser@localhost;****
+GRANT ALL PRIVILEGES ON roundcube.* TO roundcubeuser@localhost;
 
 PARA ATUALIZAR OS PREVILEGIOS DO BANCO USE
 
@@ -252,6 +252,45 @@ Lembre-se, caso vocẽ use as configuracoes acima, tome nota:
 **Senha = password**
 
 ### 11 Configurando o Apache
+
+Nesta Configuração do apache, iremos deixar para que os sites instalados possam abrir direcionando para a pagina da web em questão.
+Digite no terminal **sudo nano /etc/apache2/sites-available/roundcube.conf**
+
+![Captura de tela_2021-05-02_02-48-45](https://user-images.githubusercontent.com/61568309/116803827-fe48f800-aaf0-11eb-89b7-23108e4e1652.png)
+
+isso criara um arquivo roundcube.conf, para que possamos também habilitar como padrao de leitura do apache criando um VirtualHost coexistindo todos os sites com a mesma porta rodando em um mesmo servico.
+
+o comando **sudo nano /etc/apache2/sites-available/roundcube.conf** Criara um documento fazio!
+Cole o seguinte script e deite com as informacoes parq que fique parecicom com a imagem:
+
+<VirtualHost *:80>
+  ServerName tecmint.com
+  DocumentRoot /var/www/html/roundcubemail/
+
+  ErrorLog ${APACHE_LOG_DIR}/roundcube_error.log
+  CustomLog ${APACHE_LOG_DIR}/roundcube_access.log combined
+
+  <Directory />
+    Options FollowSymLinks
+    AllowOverride All
+  </Directory>
+
+  <Directory /var/www/html/roundcubemail/>
+    Options FollowSymLinks MultiViews
+    AllowOverride All
+    Order allow,deny
+    allow from all
+  </Directory>
+
+</VirtualHost>
+
+Deixe parecido com este
+
+![Captura de tela_2021-05-02_02-50-33](https://user-images.githubusercontent.com/61568309/116803849-34867780-aaf1-11eb-81bb-5db464e8d3e1.png)
+
+
+
+
 
 ### 12 configurando o RoundCube
 
