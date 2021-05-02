@@ -54,11 +54,12 @@ caso queira pode digitar **hostnamectl** o resultado sera como ha figura abaixo
 
 ### 02 - Inserir registros DNS para o domínio.
 De posse com o nome que você já definiu vamos inserir alguns dados no **registro.br**
+![Captura de tela_2021-05-01_23-46-23](https://user-images.githubusercontent.com/61568309/116800686-bf5b7800-aad9-11eb-9ef3-969e071f5232.png)
+
 Digite o MX
-
 ![Captura de tela_2021-05-01_23-49-36](https://user-images.githubusercontent.com/61568309/116800613-32182380-aad9-11eb-99f2-0247ff9a02e3.png)
-Digite o endereco do site
 
+Digite o endereco do site
 ![Captura de tela_2021-05-01_23-50-46](https://user-images.githubusercontent.com/61568309/116800616-393f3180-aad9-11eb-8121-e53089149a12.png)
 Crie o SPF
 ![Captura de tela_2021-05-02_00-00-04](https://user-images.githubusercontent.com/61568309/116800657-84594480-aad9-11eb-9c8b-fb8f75a0ca63.png)
